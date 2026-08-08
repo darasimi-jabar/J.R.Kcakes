@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.R.K Cakes - 20 Cake Collection</title>
+    <style>
+        :root {
+            --primary-color: #d81b60;
+            --secondary-color: #fce4ec;
+            --dark-color: #333333;
+            --light-color: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--dark-color);
+            background-color: #fafafa;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--light-color);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: var(--light-color);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .cake-card {
+            background: var(--light-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            text-align: center;
+            padding-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .cake-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cake-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .cake-card h3 {
+            margin: 15px 0 8px;
+            font-size: 18px;
+            color: var(--dark-color);
+        }
+
+        .cake-card p {
+            padding: 0 15px;
+            color: #666;
+            font-size: 13px;
+        }
+
+        .contact-container {
+            background-color: var(--secondary-color);
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .contact-info {
+            font-size: 18px;
+            margin: 15px 0;
+        }
+
+        .contact-info strong {
+            color: var(--primary-color);
+        }
+
+        footer {
+            background-color: var(--dark-color);
+            color: var(--light-color);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="navbar">
+            <div class="logo">J.R.K Cakes</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cakes">Cakes (20)</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to J.R.K Cakes</h1>
+        <p>Delicious, freshly baked cakes crafted with love for every celebration.</p>
+    </section>
+
+    <!-- 20 Cakes Gallery Section -->
+    <section id="cakes">
+        <h2 class="section-title">Our Complete Collection (20 Varieties)</h2>
+        <div class="gallery-grid">
+            <!-- Cake 1 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=600&q=80" alt="Classic Birthday Cake">
+                <h3>1. Classic Birthday Cake</h3>
+                <p>Colorful frosting and sweet layers designed for birthdays.</p>
+            </div>
+            <!-- Cake 2 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=600&q=80" alt="Elegant Wedding Cake">
+                <h3>2. Elegant Wedding Cake</h3>
+                <p>Multi-tiered perfection tailored for your big day.</p>
+            </div>
+            <!-- Cake 3 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80" alt="Chocolate Fudge Cupcakes">
+                <h3>3. Chocolate Cupcakes</h3>
+                <p>Rich chocolate cupcakes with creamy frosting swirls.</p>
+            </div>
+            <!-- Cake 4 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Velvet Dream Cake">
+                <h3>4. Velvet Dream Cake</h3>
+                <p>Smooth red velvet with cream cheese icing.</p>
+            </div>
+            <!-- Cake 5 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80" alt="Berry Fruit Tart Cake">
+                <h3>5. Berry Fruit Tart</h3>
+                <p>Fresh seasonal berries over sweet custard sponge.</p>
+            </div>
+            <!-- Cake 6 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1557308536-ee4ade1b8c88?auto=format&fit=crop&w=600&q=80" alt="Caramel Drip Cake">
+                <h3>6. Caramel Drip Cake</h3>
+                <p>Decadent sponge dripping with golden caramel.</p>
+            </div>
+            <!-- Cake 7 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1542826438-bd32f26d6446?auto=format&fit=crop&w=600&q=80" alt="Strawberry Shortcake">
+                <h3>7. Strawberry Shortcake</h3>
+                <p>Light sponge with fresh whipped cream and strawberries.</p>
+            </div>
+            <!-- Cake 8 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=80" alt="Vanilla Bean Cake">
+                <h3>8. Vanilla Bean Cake</h3>
+                <p>Fluffy vanilla bean sponge with rich buttercream.</p>
+            </div>
+            <!-- Cake 9 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=600&q=80" alt="Lemon Drizzle Cake">
+                <h3>9. Lemon Drizzle Cake</h3>
+                <p>Zesty and refreshing cake with citrus glaze.</p>
+            </div>
+            <!-- Cake 10 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=600&q=80" alt="Mocha Coffee Cake">
+                <h3>10. Mocha Coffee Cake</h3>
+                <p>Coffee-infused sponge with chocolate espresso buttercream.</p>
+            </div>
+            <!-- Cake 11 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=600&q=80" alt="Blueberry Cheesecake">
+                <h3>11. Blueberry Cheesecake</h3>
+                <p>Creamy baked cheesecake topped with fresh blueberries.</p>
+            </div>
+            <!-- Cake 12 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=600&q=80" alt="Black Forest Cake">
+                <h3>12. Black Forest Cake</h3>
+                <p>Chocolate sponge with cherries and whipped cream.</p>
+            </div>
+            <!-- Cake 13 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=600&q=80" alt="Mango Delight Cake">
+                <h3>13. Mango Delight Cake</h3>
+                <p>Tropical fresh mango cream layered inside soft sponge.</p>
+            </div>
+            <!-- Cake 14 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=600&q=80" alt="Oreo Cookies Cake">
+                <h3>14. Oreo Cookies Cake</h3>
+                <p>Crushed cookies blended into rich creamy frosting layers.</p>
+            </div>
+            <!-- Cake 15 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1582234372722-50d7ccc30741?auto=format&fit=crop&w=600&q=80" alt="Rainbow Sprinkle Cake">
+                <h3>15. Rainbow Sprinkle Cake</h3>
+                <p>Fun colorful sponge covered in joyful sprinkles.</p>
+            </div>
+            <!-- Cake 16 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1579372786545-d24232daf58c?auto=format&fit=crop&w=600&q=80" alt="Pistachio Rose Cake">
+                <h3>16. Pistachio Rose Cake</h3>
+                <p>Nutty pistachio flavor infused with subtle rose notes.</p>
+            </div>
+            <!-- Cake 17 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80" alt="Peanut Butter Crunch Cake">
+                <h3>17. Peanut Butter Cake</h3>
+                <p>Creamy peanut butter frosting over nutty sponge layers.</p>
+            </div>
+            <!-- Cake 18 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1516715094483-75da7dee9754?auto=format&fit=crop&w=600&q=80" alt="Tiramisu Cake">
+                <h3>18. Tiramisu Cake</h3>
+                <p>Italian coffee-soaked sponge with mascarpone cream.</p>
+            </div>
+            <!-- Cake 19 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1616031036034-e2448f220371?auto=format&fit=crop&w=600&q=80" alt="Coconut Passion Cake">
+                <h3>19. Coconut Passion Cake</h3>
+                <p>Flaked coconut crust with tropical passion fruit filling.</p>
+            </div>
+            <!-- Cake 20 -->
+            <div class="cake-card">
+                <img src="https://images.unsplash.com/photo-1602351447937-745a72061bc8?auto=format&fit=crop&w=600&q=80" alt="Special Anniversary Cake">
+                <h3>20. Anniversary Special</h3>
+                <p>Custom romantic design crafted for special milestones.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About J.R.K Cakes</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 18px;">
+            At J.R.K Cakes, we take pride in delivering premium quality pastries and custom-designed cakes tailored to make your special moments unforgettable. Every single bite is baked to perfection using the finest ingredients.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <p class="contact-info"><strong>Address:</strong> Jubilee, Ikare Akoko, Ondo State (Near Abubakar Hospital)</p>
+            <p class="contact-info"><strong>Phone Number:</strong> 08139783550</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 J.R.K Cakes. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
